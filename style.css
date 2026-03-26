@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; margin: 0; }
+header { background: #0a3d62; color: white; padding: 15px; }
+nav a { color: white; margin: 10px; text-decoration: none; }
+.hero { background: url('images/banner.jpg') center/cover; color: white; padding: 80px; text-align: center; }
+.btn { background: orange; padding: 10px 20px; color: white; text-decoration: none; }
+.container { display: flex; flex-wrap: wrap; gap: 20px; padding: 20px; }
+.card { width: 300px; box-shadow: 0 0 10px #ccc; padding: 10px; }
+.card img { width: 100%; }
+.gallery img { width: 200px; cursor: pointer; }
+.modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); }
+.modal img { display: block; margin: 100px auto; width: 60%; }
+form input, form select, form textarea, form button { width: 100%; padding: 10px; margin: 5px 0; }
+iframe { width: 100%; height: 300px; border: none; }
+footer { background: #0a3d62; color: white; text-align: center; padding: 10px; }

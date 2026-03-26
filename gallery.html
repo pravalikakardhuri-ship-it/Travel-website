@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Gallery</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a href="gallery.html">Gallery</a>
+<a href="booking.html">Booking</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+
+<section class="gallery container">
+<img src="image1.jpg" onclick="openModal(this.src)">
+<img src="image2.jpg" onclick="openModal(this.src)">
+<img src="paris.jpg" onclick="openModal(this.src)">
+<img src="london.jpg" onclick="openModal(this.src)">
+<img src="tokyo.jpg" onclick="openModal(this.src)">
+
+</section>
+
+
+<div id="modal" class="modal" onclick="closeModal()">
+<img id="modalImg">
+</div>
+
+
+<footer>
+<p>© 2025 Travel Explorer</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
